@@ -1,0 +1,30 @@
+.clock {
+  display: flex;
+  text-align: center;
+  margin: 300px 550px;
+  align-items: center;
+  gap: 20px;
+  font-family: "Inter", sans-serif;
+  color: gray;
+}
+
+.time-block {
+  text-align: center;
+}
+
+.time-block span {
+  display: block;
+  font-size: 64px;
+  font-weight: 700;
+}
+
+.time-block label {
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+.separator {
+  font-size: 64px;
+  font-weight: 700;
+  margin-top: -10px;
+}
